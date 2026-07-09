@@ -1,0 +1,466 @@
+order_id,customer_id,order_date,category,product,quantity,unit_price,region,status
+ORD00318,CUST0099,2025-01-31,Home & Kitchen,Coffee Maker,2.0,52.59,north,Cancelled
+ORD00297,CUST0038,2025-05-11,Electronics,Phone Charger,1.0,81.52,South,Completed
+ORD00192,CUST0037,2025-02-19,Electronics,USB Cable,1.0,88.98,East,completed
+ORD00416,CUST0023,2025-06-24,Apparel,Jacket,2.0,33.19,North,Returned
+ORD00104,CUST0117,2025-08-10,Electronics,USB Cable,1.0,9.15,South ,Completed
+ORD00108,CUST0010,2025-07-25,Toys,Action Figure,3.0,131.6,North,Completed
+ORD00240,CUST0098,20/01/2025,Electronics,Power Bank,1.0,127.15,South ,Completed
+ORD00081,CUST0106,2025-06-15,Apparel,Sneakers,1.0,85.33,South,Cancelled
+ORD00344,CUST0071,2025-01-13,apparel,Jacket,1.0,41.73,West,completed
+ORD00367,CUST0062,2025-03-14,Beauty,Sunscreen,3.0,92.32,East,Completed
+ORD00195,CUST0041,2025-02-05,Toys,Puzzle,2.0,134.82,East,completed
+ORD00160,CUST0015,2025-06-05,Apparel,Jeans,2.0,141.51,north,Completed
+ORD00082,CUST0035,2025-03-19,apparel,Sneakers,1.0,74.56,South ,Completed
+ORD00162,CUST0074,2025-06-07,Apparel,Jeans,1.0,68.95,East,Returned
+ORD00303,CUST0078,2025-01-30,Electronics,Bluetooth Speaker,1.0,139.3,West,completed
+ORD00158,CUST0108,2025-01-08,Apparel,Sneakers,1.0,61.24,East,Completed
+ORD00129,CUST0035,2025-03-10,Electronics,Power Bank,3.0,125.78,North,Returned
+ORD00089,CUST0002,2025-02-10,Electronics,Power Bank,5.0,41.98,East,completed
+ORD00438,CUST0094,2025-08-15,Home & Kitchen,Toaster,,45.38,South ,Completed
+ORD00393,CUST0062,2025-08-14,Beauty,Sunscreen,1.0,130.49,South ,Returned
+ORD00017,CUST0052,2025-06-26,Sports,Dumbbells,2.0,115.25,South,Cancelled
+ORD00015,CUST0031,2025-01-29,Electronics,Power Bank,1.0,77.38,East,Cancelled
+ORD00288,CUST0115,2025-05-25,apparel,Jacket,2.0,90.07,West,Cancelled
+ORD00028,CUST0027,2025-05-14,electronics,USB Cable,3.0,90.88,East,Cancelled
+ORD00426,CUST0023,2025-01-23,Electronics,USB Cable,3.0,55.1,North,Completed
+ORD00180,CUST0058,2025-03-23,Sports,Resistance Bands,1.0,25.8,South ,Completed
+ORD00133,CUST0015,2025-01-30,Sports,Running Shoes,1.0,115.2,East,Completed
+ORD00194,CUST0005,2025-05-09,Home & Kitchen,Cookware Set,2.0,80.3,North,Completed
+ORD00283,CUST0018,2025-08-08,Beauty,Lipstick,1.0,89.33,north,Completed
+ORD00300,CUST0119,2025-03-09,electronics,Wireless Earbuds,2.0,17.59,South,Completed
+ORD00260,CUST0047,2025-04-07,Toys,RC Car,5.0,42.42,East,Completed
+ORD00340,CUST0070,2025-05-07,Toys,Board Game,1.0,133.61,West,Cancelled
+ORD00256,CUST0009,2025-03-10,Sports,Dumbbells,1.0,46.19,West,Returned
+ORD00067,CUST0110,2025-06-01,Toys,Board Game,2.0,125.25,East,Cancelled
+ORD00398,CUST0012,2025-07-25,Sports,Dumbbells,1.0,73.19,north,Completed
+ORD00279,CUST0106,2025-05-20,electronics,Power Bank,1.0,46.04,East,completed
+ORD00431,CUST0027,2025-05-21,Electronics,Power Bank,2.0,63.96,North,Cancelled
+ORD00287,CUST0055,2025-05-17,Toys,Action Figure,5.0,16.99,West,Returned
+ORD00016,CUST0017,2025-07-14,electronics,USB Cable,5.0,17.83,north,Returned
+ORD00398,CUST0012,2025-07-25,Sports,Dumbbells,1.0,73.19,north,Completed
+ORD00074,CUST0017,2025-03-19,Apparel,Jacket,1.0,59.25,North,completed
+ORD00115,CUST0085,2025-02-01,Electronics,USB Cable,1.0,34.95,West,Completed
+ORD00282,CUST0073,2025-02-22,Sports,Dumbbells,2.0,27.77,South,Completed
+ORD00113,CUST0107,2025-08-15,Sports,Resistance Bands,3.0,111.18,West,Completed
+ORD00052,CUST0034,2025-07-10,Sports,Resistance Bands,2.0,135.4,West,Completed
+ORD00230,CUST0039,2025-05-02,apparel,Sneakers,1.0,115.13,South,Returned
+ORD00396,CUST0002,2025-08-17,Sports,Dumbbells,5.0,125.35,north,Completed
+ORD00127,CUST0028,2025-01-27,Electronics,Phone Charger,2.0,52.37,north,completed
+ORD00084,CUST0067,2025-07-13,Electronics,Phone Charger,2.0,13.71,South,Completed
+ORD00403,CUST0033,2025-07-04,Toys,Puzzle,5.0,109.79,West,Completed
+ORD00226,CUST0028,2025-04-23,Electronics,Bluetooth Speaker,3.0,14.28,South,completed
+ORD00311,CUST0073,2025-04-05,Beauty,Face Cream,2.0,72.86,South,Cancelled
+ORD00248,CUST0119,2025-07-30,Electronics,Bluetooth Speaker,2.0,28.48,South ,Completed
+ORD00088,CUST0119,2025-03-10,Toys,Board Game,5.0,15.33,north,Returned
+ORD00135,CUST0023,2025-05-08,apparel,Jacket,1.0,25.04,South ,Completed
+ORD00231,CUST0050,2025-05-23,Electronics,Power Bank,2.0,145.43,north,Returned
+ORD00041,CUST0094,2025-06-02,Home & Kitchen,Toaster,1.0,13.43,West,Cancelled
+ORD00322,CUST0075,2025-04-06,Apparel,Jeans,1.0,124.96,South ,Completed
+ORD00350,CUST0065,2025-08-20,Apparel,Sneakers,1.0,19.21,South ,Completed
+ORD00370,CUST0093,2025-07-28,Electronics,Power Bank,3.0,149.26,South,Cancelled
+ORD00298,CUST0010,2025-05-08,Apparel,Sneakers,2.0,24.01,South ,completed
+ORD00238,CUST0033,2025-05-21,Sports,Resistance Bands,5.0,42.89,South ,Cancelled
+ORD00368,CUST0025,2025-08-17,apparel,Jacket,3.0,108.98,South ,Cancelled
+ORD00328,CUST0046,2025-01-15,Apparel,T-Shirt,5.0,118.55,West,completed
+ORD00249,CUST0065,2025-07-09,Sports,Resistance Bands,1.0,62.51,South,Completed
+ORD00124,CUST0041,2025-04-17,Sports,Running Shoes,5.0,72.4,South ,Completed
+ORD00068,CUST0044,06/06/2025,Toys,Puzzle,5.0,73.99,South ,Completed
+ORD00329,CUST0098,2025-05-17,electronics,Bluetooth Speaker,3.0,42.24,South ,Completed
+ORD00378,CUST0081,2025-02-18,Electronics,Phone Charger,5.0,126.32,,
+ORD00434,CUST0080,2025-03-02,Beauty,Lipstick,1.0,103.32,North,Cancelled
+ORD00266,CUST0089,2025-07-17,Apparel,Sneakers,1.0,,South ,completed
+ORD00062,CUST0078,2025-04-05,Apparel,Sneakers,3.0,44.39,South,completed
+ORD00365,CUST0055,2025-03-20,Electronics,Bluetooth Speaker,1.0,94.38,South ,Cancelled
+ORD00229,CUST0101,2025-03-30,Sports,Resistance Bands,2.0,14.66,South ,Completed
+ORD00060,CUST0007,2025-01-05,Sports,Running Shoes,5.0,19.63,South ,completed
+ORD00155,CUST0018,2025-02-11,apparel,Sneakers,2.0,82.9,South,completed
+ORD00011,CUST0020,2025-01-24,Beauty,Shampoo,1.0,80.35,North,Completed
+ORD00117,CUST0036,2025-08-19,Apparel,Jacket,5.0,28.95,north,Completed
+ORD00420,CUST0097,2025-04-03,Apparel,Jeans,3.0,55.13,East,Returned
+ORD00408,CUST0039,2025-08-15,Home & Kitchen,Cookware Set,2.0,93.56,South ,completed
+ORD00057,CUST0086,2025-01-08,Toys,Puzzle,1.0,69.89,West,Cancelled
+ORD00125,CUST0013,2025-01-22,Home & Kitchen,Coffee Maker,1.0,20.95,North,Completed
+ORD00102,CUST0082,2025-03-30,apparel,Cap,1.0,18.49,north,Cancelled
+ORD00025,CUST0020,2025-07-07,Toys,Action Figure,2.0,106.92,north,Completed
+ORD00404,CUST0014,2025-02-18,Sports,Dumbbells,2.0,125.09,South ,Cancelled
+ORD00165,CUST0107,2025-03-28,Beauty,Shampoo,1.0,58.03,South ,Returned
+ORD00032,CUST0078,2025-02-09,apparel,T-Shirt,1.0,113.42,East,Cancelled
+ORD00106,CUST0075,2025-03-21,Home & Kitchen,Blender,3.0,99.78,West,Completed
+ORD00112,CUST0050,2025-08-16,apparel,Sneakers,1.0,21.8,north,Returned
+ORD00154,CUST0087,2025-08-20,Apparel,Jacket,5.0,119.38,South,Cancelled
+ORD00137,CUST0103,2025-01-06,Sports,Water Bottle,1.0,24.35,East,Returned
+ORD00147,CUST0037,2025-05-23,Electronics,Phone Charger,1.0,54.82,South ,Completed
+ORD00335,CUST0101,2025-07-01,Sports,Water Bottle,3.0,53.05,north,completed
+ORD00197,CUST0077,2025-07-23,Beauty,Face Cream,2.0,90.89,South ,Completed
+ORD00038,CUST0112,29/06/2025,Sports,Dumbbells,1.0,30.61,North,Completed
+ORD00211,CUST0092,2025-04-28,Apparel,T-Shirt,1.0,31.07,South ,Cancelled
+ORD00412,CUST0019,2025-03-15,Apparel,Jacket,5.0,119.55,South ,Cancelled
+ORD00145,CUST0092,2025-04-26,Toys,RC Car,1.0,144.0,North,Cancelled
+ORD00331,CUST0070,2025-05-25,Electronics,Phone Charger,2.0,88.03,South,Completed
+ORD00432,CUST0025,2025-02-26,Sports,Resistance Bands,1.0,30.86,north,Cancelled
+ORD00383,CUST0071,2025-04-24,Electronics,Wireless Earbuds,3.0,24.44,West,Completed
+ORD00167,CUST0005,2025-05-20,apparel,Cap,2.0,148.46,West,Cancelled
+ORD00306,CUST0059,2025-06-10,electronics,Phone Charger,3.0,146.46,,
+ORD00241,CUST0080,2025-04-27,electronics,Bluetooth Speaker,1.0,39.06,East,Completed
+ORD00198,CUST0100,2025-05-15,Apparel,T-Shirt,2.0,76.22,South ,completed
+ORD00359,CUST0066,2025-05-13,Apparel,Sneakers,3.0,76.79,East,Completed
+ORD00099,CUST0042,2025-08-20,electronics,USB Cable,1.0,106.55,,
+ORD00410,CUST0098,2025-03-24,Home & Kitchen,Toaster,2.0,106.59,South ,Completed
+ORD00267,CUST0045,2025-01-22,electronics,Phone Charger,2.0,138.72,North,Returned
+ORD00270,CUST0051,17/02/2025,Toys,Puzzle,5.0,65.52,South,Completed
+ORD00269,CUST0067,2025-07-24,Electronics,Phone Charger,3.0,23.53,South,Returned
+ORD00379,CUST0009,2025-05-31,apparel,Jeans,1.0,62.46,East,Returned
+ORD00131,CUST0093,2025-02-10,Apparel,Sneakers,2.0,72.42,East,Cancelled
+ORD00156,CUST0011,2025-05-13,Beauty,Sunscreen,1.0,109.02,North,Cancelled
+ORD00371,CUST0024,2025-02-13,Toys,Action Figure,2.0,50.63,,
+ORD00128,CUST0104,2025-03-13,Beauty,Sunscreen,1.0,24.31,north,Returned
+ORD00056,CUST0096,2025-08-17,Beauty,Lipstick,5.0,63.38,West,completed
+ORD00176,CUST0023,2025-08-07,apparel,Sneakers,1.0,25.41,North,Completed
+ORD00103,CUST0074,2025-01-28,apparel,Jeans,2.0,129.17,South,Completed
+ORD00415,CUST0070,2025-06-15,Toys,Puzzle,3.0,108.06,East,completed
+ORD00138,CUST0052,2025-03-04,Beauty,Face Cream,2.0,127.92,West,completed
+ORD00005,CUST0074,2025-06-10,Sports,Yoga Mat,2.0,49.63,north,Cancelled
+ORD00273,CUST0118,2025-06-08,electronics,Phone Charger,1.0,128.06,South,Cancelled
+ORD00307,CUST0030,2025-01-27,Home & Kitchen,Air Fryer,,44.23,north,Completed
+ORD00187,CUST0098,2025-03-30,Beauty,Lipstick,3.0,148.3,West,Returned
+ORD00191,CUST0113,2025-01-28,Toys,Action Figure,2.0,9.16,West,Returned
+ORD00186,CUST0054,2025-01-16,Sports,Running Shoes,2.0,18.36,South,Completed
+ORD00418,CUST0063,2025-06-10,Beauty,Sunscreen,1.0,117.86,north,Cancelled
+ORD00244,CUST0090,2025-04-28,Sports,Yoga Mat,1.0,144.22,north,Returned
+ORD00341,CUST0003,2025-08-05,Apparel,Jeans,2.0,18.47,North,Cancelled
+ORD00366,CUST0075,2025-07-31,Apparel,Sneakers,1.0,104.16,north,Completed
+ORD00140,CUST0020,2025-02-20,Home & Kitchen,Cookware Set,1.0,28.8,South,completed
+ORD00083,CUST0030,2025-03-06,Electronics,USB Cable,3.0,53.77,,
+ORD00440,CUST0018,2025-07-17,Home & Kitchen,Air Fryer,2.0,39.71,north,Cancelled
+ORD00054,CUST0054,2025-06-30,Home & Kitchen,Cookware Set,2.0,106.54,South,Completed
+ORD00205,CUST0007,2025-05-31,apparel,Jeans,1.0,95.43,South,Returned
+ORD00085,CUST0086,2025-04-15,Sports,Water Bottle,1.0,74.74,East,Cancelled
+ORD00400,CUST0047,2025-06-21,apparel,Cap,2.0,37.37,West,Cancelled
+ORD00160,CUST0015,2025-06-05,Apparel,Jeans,2.0,141.51,north,Completed
+ORD00263,CUST0070,25/08/2025,Toys,RC Car,2.0,83.88,South ,Completed
+ORD00394,CUST0099,2025-01-04,Electronics,Wireless Earbuds,1.0,101.01,South ,completed
+ORD00189,CUST0066,2025-02-18,Home & Kitchen,Air Fryer,2.0,110.4,South,Completed
+ORD00075,CUST0062,2025-05-27,Home & Kitchen,Coffee Maker,1.0,131.93,East,Completed
+ORD00255,CUST0116,2025-07-19,Sports,Yoga Mat,1.0,66.76,North,completed
+ORD00397,CUST0036,2025-03-24,Toys,Puzzle,1.0,114.7,South,Cancelled
+ORD00292,CUST0002,13/05/2025,Toys,Building Blocks,1.0,92.3,South ,Completed
+ORD00024,CUST0001,2025-01-16,Toys,Puzzle,5.0,64.95,South,Completed
+ORD00190,CUST0046,03/03/2025,electronics,USB Cable,2.0,72.93,South,completed
+ORD00285,CUST0010,2025-04-17,Home & Kitchen,Toaster,3.0,46.16,West,Completed
+ORD00326,CUST0081,2025-06-14,apparel,Sneakers,1.0,,north,Returned
+ORD00382,CUST0077,2025-05-17,Electronics,USB Cable,3.0,44.32,north,Completed
+ORD00051,CUST0097,2025-05-24,Home & Kitchen,Coffee Maker,3.0,83.42,north,Cancelled
+ORD00039,CUST0004,2025-08-12,Toys,Action Figure,1.0,124.52,South,Returned
+ORD00219,CUST0072,2025-04-27,Electronics,USB Cable,1.0,80.88,north,Completed
+ORD00006,CUST0059,2025-01-26,apparel,T-Shirt,5.0,41.06,West,Cancelled
+ORD00076,CUST0081,2025-05-06,Toys,Building Blocks,5.0,17.28,North,completed
+ORD00143,CUST0083,2025-04-05,apparel,Sneakers,2.0,13.34,East,Completed
+ORD00048,CUST0059,2025-05-02,Apparel,Jeans,1.0,14.56,north,Completed
+ORD00047,CUST0105,2025-06-08,electronics,Phone Charger,2.0,102.27,East,Completed
+ORD00071,CUST0045,2025-05-02,Apparel,Jacket,3.0,90.58,north,completed
+ORD00408,CUST0039,2025-08-15,Home & Kitchen,Cookware Set,2.0,93.56,South ,completed
+ORD00080,CUST0010,2025-06-30,Toys,Action Figure,1.0,40.87,East,Completed
+ORD00031,CUST0039,2025-01-03,apparel,Cap,5.0,100.86,South ,completed
+ORD00012,CUST0071,2025-04-30,electronics,USB Cable,,92.62,north,Cancelled
+ORD00202,CUST0041,2025-06-30,apparel,Jeans,1.0,117.51,South,Completed
+ORD00442,CUST0009,2025-07-14,Home & Kitchen,Coffee Maker,1.0,13.74,West,Returned
+ORD00356,CUST0007,2025-03-26,Sports,Yoga Mat,2.0,134.32,South ,Returned
+ORD00116,CUST0009,2025-07-21,Electronics,Phone Charger,1.0,148.41,north,Returned
+ORD00026,CUST0021,2025-05-03,Electronics,Phone Charger,1.0,15.12,north,completed
+ORD00066,CUST0056,2025-06-12,Toys,Building Blocks,2.0,144.43,West,Returned
+ORD00212,CUST0066,2025-08-18,Apparel,Jeans,2.0,129.57,West,Completed
+ORD00234,CUST0118,2025-01-31,Electronics,Bluetooth Speaker,1.0,144.62,South ,Completed
+ORD00091,CUST0066,2025-04-09,Toys,Puzzle,2.0,86.28,South,completed
+ORD00369,CUST0038,2025-01-07,Sports,Running Shoes,3.0,27.87,South ,Completed
+ORD00281,CUST0104,2025-07-18,electronics,USB Cable,5.0,149.14,South,Returned
+ORD00262,CUST0092,2025-03-03,Sports,Water Bottle,1.0,97.93,East,Returned
+ORD00447,CUST0087,2025-07-04,electronics,Bluetooth Speaker,2.0,123.19,North,Completed
+ORD00069,CUST0072,13/03/2025,Apparel,Jacket,5.0,44.69,north,Cancelled
+ORD00206,CUST0001,2025-05-01,Electronics,Wireless Earbuds,2.0,54.9,North,Returned
+ORD00078,CUST0080,2025-04-20,Toys,Board Game,1.0,130.14,East,completed
+ORD00419,CUST0021,2025-05-14,Beauty,Sunscreen,1.0,143.89,North,completed
+ORD00411,CUST0014,19/04/2025,Sports,Resistance Bands,1.0,132.6,North,completed
+ORD00261,CUST0057,2025-04-29,Home & Kitchen,Toaster,1.0,143.33,South ,Returned
+ORD00059,CUST0042,2025-03-25,Toys,Puzzle,1.0,44.94,South,Completed
+ORD00126,CUST0046,2025-06-21,Electronics,Power Bank,2.0,87.76,North,Completed
+ORD00043,CUST0041,2025-06-20,Apparel,Jacket,2.0,17.94,East,completed
+ORD00005,CUST0074,2025-06-10,Sports,Yoga Mat,2.0,49.63,north,Cancelled
+ORD00122,CUST0049,2025-05-21,Home & Kitchen,Air Fryer,2.0,97.9,South ,Cancelled
+ORD00245,CUST0082,22/05/2025,Electronics,Wireless Earbuds,2.0,61.86,West,Completed
+ORD00225,CUST0031,2025-04-18,Apparel,T-Shirt,1.0,122.95,north,Completed
+ORD00196,CUST0091,2025-05-11,apparel,Cap,1.0,,north,Completed
+ORD00215,CUST0029,2025-03-17,apparel,T-Shirt,3.0,138.09,East,completed
+ORD00299,CUST0070,2025-05-26,Beauty,Shampoo,2.0,130.24,West,Cancelled
+ORD00110,CUST0087,2025-08-29,apparel,Cap,2.0,124.78,East,Completed
+ORD00119,CUST0096,2025-04-18,Home & Kitchen,Air Fryer,1.0,26.0,north,Completed
+ORD00330,CUST0076,2025-02-14,Sports,Running Shoes,5.0,148.8,South,Returned
+ORD00228,CUST0076,2025-03-12,Home & Kitchen,Toaster,1.0,66.73,North,completed
+ORD00007,CUST0082,2025-06-15,Apparel,Jacket,3.0,141.0,North,completed
+ORD00389,CUST0013,2025-04-20,apparel,Jacket,5.0,,South ,Completed
+ORD00237,CUST0093,2025-08-28,Apparel,Jeans,1.0,45.03,north,completed
+ORD00339,CUST0033,2025-06-27,Toys,Building Blocks,1.0,37.78,North,Cancelled
+ORD00252,CUST0092,2025-03-10,apparel,Jeans,3.0,18.44,South,Completed
+ORD00272,CUST0082,2025-06-21,Beauty,Shampoo,2.0,24.18,West,completed
+ORD00210,CUST0114,2025-05-20,Beauty,Lipstick,2.0,148.45,north,Completed
+ORD00327,CUST0065,2025-05-05,Sports,Running Shoes,2.0,,East,completed
+ORD00242,CUST0068,2025-04-16,Toys,Building Blocks,1.0,83.57,North,Completed
+ORD00405,CUST0001,2025-05-10,electronics,USB Cable,2.0,101.5,South,Completed
+ORD00004,CUST0034,2025-04-02,Beauty,Face Cream,1.0,61.95,East,completed
+ORD00386,CUST0064,2025-02-11,Apparel,Jacket,3.0,66.19,North,completed
+ORD00123,CUST0093,2025-08-07,Sports,Yoga Mat,5.0,107.65,South ,completed
+ORD00079,CUST0071,2025-02-10,Apparel,Jeans,,101.78,South,Returned
+ORD00048,CUST0059,2025-05-02,Apparel,Jeans,1.0,14.56,north,Completed
+ORD00387,CUST0086,2025-08-21,Apparel,T-Shirt,1.0,103.37,North,completed
+ORD00445,CUST0102,2025-04-01,apparel,Sneakers,1.0,81.32,East,Completed
+ORD00065,CUST0009,2025-05-17,electronics,Power Bank,5.0,13.83,West,Cancelled
+ORD00019,CUST0066,2025-08-09,Electronics,Bluetooth Speaker,1.0,136.57,East,Completed
+ORD00320,CUST0105,2025-06-23,Apparel,Jacket,2.0,80.91,East,Cancelled
+ORD00152,CUST0107,2025-02-09,Beauty,Sunscreen,1.0,92.81,South,Returned
+ORD00446,CUST0028,2025-05-12,Home & Kitchen,Coffee Maker,1.0,40.66,South ,Cancelled
+ORD00044,CUST0025,2025-03-17,apparel,Sneakers,1.0,65.14,north,Returned
+ORD00181,CUST0067,2025-08-11,Home & Kitchen,Cookware Set,2.0,79.41,North,Completed
+ORD00354,CUST0073,2025-08-29,Home & Kitchen,Toaster,2.0,90.74,North,Completed
+ORD00164,CUST0031,2025-07-21,Beauty,Lipstick,3.0,10.31,North,Cancelled
+ORD00308,CUST0120,2025-04-09,Electronics,Bluetooth Speaker,1.0,74.99,South,Returned
+ORD00141,CUST0083,2025-05-29,Toys,Board Game,5.0,88.05,West,completed
+ORD00372,CUST0054,2025-04-01,Home & Kitchen,Air Fryer,3.0,20.68,South,Cancelled
+ORD00435,CUST0073,2025-05-30,Beauty,Sunscreen,3.0,51.41,South,completed
+ORD00188,CUST0038,2025-02-06,Toys,Building Blocks,1.0,71.84,North,Completed
+ORD00315,CUST0096,2025-06-29,Electronics,Bluetooth Speaker,5.0,81.81,East,Completed
+ORD00343,CUST0043,2025-02-10,Sports,Dumbbells,2.0,134.34,North,Completed
+ORD00297,CUST0038,2025-05-11,Electronics,Phone Charger,1.0,81.52,,
+ORD00169,CUST0103,2025-08-25,Home & Kitchen,Coffee Maker,3.0,78.65,north,Cancelled
+ORD00378,CUST0081,2025-02-18,Electronics,Phone Charger,5.0,126.32,North,Completed
+ORD00046,CUST0102,2025-02-24,Beauty,Perfume,2.0,70.79,north,Completed
+ORD00450,CUST0029,2025-05-01,apparel,T-Shirt,1.0,71.79,West,Returned
+ORD00144,CUST0058,2025-07-22,Sports,Water Bottle,2.0,86.71,South ,Completed
+ORD00271,CUST0074,2025-02-22,Sports,Water Bottle,1.0,108.07,East,Completed
+ORD00274,CUST0066,2025-04-06,electronics,Bluetooth Speaker,1.0,24.61,South ,Returned
+ORD00200,CUST0085,2025-02-23,Toys,Building Blocks,3.0,27.61,north,Cancelled
+ORD00042,CUST0001,2025-01-12,electronics,USB Cable,2.0,34.99,South ,Completed
+ORD00264,CUST0083,2025-06-20,electronics,Wireless Earbuds,5.0,43.25,East,Returned
+ORD00022,CUST0036,2025-02-05,Apparel,Jeans,1.0,84.15,West,Returned
+ORD00305,CUST0099,2025-07-19,apparel,Jeans,1.0,26.02,East,Completed
+ORD00109,CUST0069,2025-04-12,Sports,Resistance Bands,1.0,20.82,North,Cancelled
+ORD00232,CUST0035,2025-08-01,Toys,Action Figure,1.0,84.06,South,Completed
+ORD00246,CUST0030,2025-01-25,Sports,Running Shoes,2.0,146.78,north,Completed
+ORD00178,CUST0102,2025-02-21,Home & Kitchen,Air Fryer,2.0,39.84,South,Returned
+ORD00058,CUST0073,2025-08-21,Toys,Puzzle,2.0,83.85,West,completed
+ORD00348,CUST0011,2025-06-28,apparel,Cap,1.0,29.46,South ,Completed
+ORD00421,CUST0118,2025-03-03,Electronics,Wireless Earbuds,3.0,57.13,South ,completed
+ORD00204,CUST0096,2025-08-25,Electronics,Phone Charger,3.0,19.22,West,Cancelled
+ORD00324,CUST0046,2025-06-24,Sports,Water Bottle,2.0,12.19,West,Returned
+ORD00304,CUST0064,2025-06-29,Home & Kitchen,Blender,1.0,108.52,North,Returned
+ORD00289,CUST0001,2025-02-10,Toys,Building Blocks,1.0,139.98,West,Completed
+ORD00427,CUST0041,11/06/2025,Apparel,Jacket,2.0,63.1,West,Completed
+ORD00171,CUST0056,2025-08-11,Toys,Action Figure,2.0,14.01,East,completed
+ORD00030,CUST0048,2025-03-31,Apparel,Cap,1.0,26.81,North,Returned
+ORD00239,CUST0093,2025-04-01,Toys,Board Game,1.0,112.05,South,Returned
+ORD00251,CUST0024,2025-08-29,Toys,Board Game,1.0,58.53,West,Completed
+ORD00163,CUST0003,2025-07-21,Beauty,Face Cream,2.0,85.26,north,completed
+ORD00150,CUST0028,2025-04-03,electronics,USB Cable,2.0,59.38,East,Returned
+ORD00349,CUST0069,2025-07-29,Apparel,Cap,1.0,127.39,north,Completed
+ORD00345,CUST0026,2025-06-10,Sports,Yoga Mat,1.0,124.99,north,Completed
+ORD00095,CUST0043,2025-02-02,Sports,Dumbbells,2.0,145.01,north,completed
+ORD00063,CUST0087,2025-08-26,Home & Kitchen,Air Fryer,1.0,90.17,East,completed
+ORD00222,CUST0011,2025-08-21,Beauty,Perfume,2.0,131.49,West,Completed
+ORD00086,CUST0059,2025-07-28,Toys,Action Figure,3.0,142.22,north,Completed
+ORD00188,CUST0038,2025-02-06,Toys,Building Blocks,1.0,71.84,North,Completed
+ORD00090,CUST0066,2025-02-09,electronics,USB Cable,1.0,99.97,West,Cancelled
+ORD00295,CUST0018,2025-02-25,Sports,Resistance Bands,3.0,70.82,North,Completed
+ORD00035,CUST0056,2025-05-30,Home & Kitchen,Toaster,1.0,126.51,north,Returned
+ORD00218,CUST0092,2025-04-24,Home & Kitchen,Cookware Set,1.0,129.34,North,Returned
+ORD00073,CUST0098,2025-03-12,Home & Kitchen,Cookware Set,1.0,112.88,South ,completed
+ORD00221,CUST0099,2025-04-15,Electronics,Wireless Earbuds,2.0,12.51,South,Returned
+ORD00280,CUST0112,2025-06-17,Apparel,Sneakers,1.0,112.51,South,Cancelled
+ORD00346,CUST0063,2025-07-20,electronics,USB Cable,5.0,24.4,West,Completed
+ORD00433,CUST0033,2025-01-19,Electronics,Power Bank,2.0,99.54,East,Completed
+ORD00013,CUST0093,2025-02-10,apparel,Jacket,1.0,49.68,West,Completed
+ORD00199,CUST0054,2025-01-05,Electronics,Power Bank,3.0,23.61,West,Cancelled
+ORD00214,CUST0060,2025-03-02,Electronics,Phone Charger,3.0,59.06,North,Completed
+ORD00417,CUST0043,2025-05-30,apparel,Cap,1.0,26.47,East,Completed
+ORD00235,CUST0084,2025-04-08,Apparel,Cap,1.0,118.12,West,completed
+ORD00388,CUST0060,2025-04-27,electronics,Wireless Earbuds,1.0,99.5,East,Cancelled
+ORD00428,CUST0014,2025-01-19,electronics,Power Bank,1.0,107.53,East,completed
+ORD00360,CUST0023,2025-08-14,Sports,Dumbbells,5.0,128.88,north,Completed
+ORD00097,CUST0041,2025-06-22,Sports,Yoga Mat,5.0,54.66,north,Completed
+ORD00291,CUST0055,2025-07-05,Home & Kitchen,Blender,2.0,,South ,Returned
+ORD00064,CUST0090,2025-06-10,Apparel,T-Shirt,2.0,106.07,South,Completed
+ORD00223,CUST0094,2025-04-11,Beauty,Face Cream,1.0,148.98,north,Returned
+ORD00096,CUST0010,2025-08-11,Toys,Building Blocks,3.0,28.47,South ,Returned
+ORD00014,CUST0078,2025-03-18,Home & Kitchen,Toaster,1.0,131.61,,
+ORD00018,CUST0071,2025-03-28,Toys,Building Blocks,1.0,39.91,North,completed
+ORD00333,CUST0100,2025-05-31,Home & Kitchen,Air Fryer,1.0,11.11,South ,Returned
+ORD00247,CUST0073,2025-06-25,Toys,Action Figure,1.0,139.23,East,completed
+ORD00358,CUST0094,2025-07-31,Home & Kitchen,Air Fryer,3.0,70.92,East,Cancelled
+ORD00208,CUST0054,2025-08-28,Apparel,Cap,3.0,110.68,North,Returned
+ORD00091,CUST0066,2025-04-09,Toys,Puzzle,2.0,86.28,South,completed
+ORD00302,CUST0040,2025-05-31,Apparel,Jeans,2.0,54.4,South ,Completed
+ORD00040,CUST0043,2025-04-13,electronics,Phone Charger,1.0,99.09,South ,completed
+ORD00087,CUST0053,2025-06-18,Sports,Resistance Bands,5.0,148.31,north,Completed
+ORD00182,CUST0026,2025-08-05,Apparel,Jacket,2.0,135.08,North,Cancelled
+ORD00314,CUST0008,2025-03-02,apparel,T-Shirt,1.0,83.23,West,Completed
+ORD00146,CUST0118,2025-02-10,Toys,Board Game,2.0,82.23,East,Cancelled
+ORD00159,CUST0058,2025-08-01,Electronics,Phone Charger,5.0,,South,Completed
+ORD00375,CUST0043,2025-02-16,Toys,Puzzle,1.0,130.46,North,Completed
+ORD00392,CUST0103,2025-04-17,Home & Kitchen,Blender,5.0,30.63,north,Completed
+ORD00443,CUST0084,2025-08-14,Beauty,Perfume,2.0,138.34,North,Completed
+ORD00321,CUST0103,2025-01-25,Toys,RC Car,3.0,86.12,West,Completed
+ORD00201,CUST0079,2025-06-23,Toys,RC Car,1.0,85.57,South ,Cancelled
+ORD00293,CUST0014,2025-04-09,Sports,Dumbbells,2.0,18.06,North,Completed
+ORD00072,CUST0041,2025-01-31,Toys,Action Figure,1.0,43.7,South ,Returned
+ORD00352,CUST0012,2025-03-23,Apparel,Jeans,5.0,92.5,South ,Completed
+ORD00385,CUST0064,2025-03-14,electronics,Power Bank,3.0,95.71,North,Completed
+ORD00334,CUST0044,2025-04-12,electronics,Phone Charger,3.0,141.75,north,Completed
+ORD00362,CUST0112,2025-06-02,electronics,Wireless Earbuds,1.0,60.89,West,Returned
+ORD00430,CUST0002,2025-08-23,apparel,Jeans,1.0,104.18,South ,Cancelled
+ORD00357,CUST0110,2025-03-21,Electronics,Phone Charger,5.0,120.7,East,Completed
+ORD00134,CUST0027,2025-06-03,apparel,T-Shirt,1.0,64.13,North,Completed
+ORD00061,CUST0031,2025-01-06,Electronics,Wireless Earbuds,1.0,36.31,north,Returned
+ORD00377,CUST0050,14/04/2025,Home & Kitchen,Toaster,2.0,97.96,West,Completed
+ORD00444,CUST0047,2025-02-14,apparel,Jacket,2.0,85.3,West,Completed
+ORD00101,CUST0059,2025-04-29,Apparel,Sneakers,,28.32,South ,Cancelled
+ORD00020,CUST0025,2025-07-20,Home & Kitchen,Toaster,2.0,75.12,West,Completed
+ORD00355,CUST0061,05/05/2025,Beauty,Perfume,1.0,62.39,north,completed
+ORD00448,CUST0018,2025-05-27,Sports,Yoga Mat,1.0,14.13,north,Returned
+ORD00265,CUST0029,2025-01-03,Sports,Running Shoes,5.0,69.12,North,Cancelled
+ORD00277,CUST0022,2025-07-01,Toys,Board Game,3.0,77.83,West,Completed
+ORD00009,CUST0028,2025-08-22,Beauty,Perfume,1.0,17.4,north,Cancelled
+ORD00310,CUST0113,2025-01-12,Electronics,Bluetooth Speaker,1.0,122.22,West,Completed
+ORD00284,CUST0107,2025-03-05,apparel,Jeans,3.0,130.98,South,Cancelled
+ORD00439,CUST0071,2025-06-01,Electronics,Power Bank,2.0,65.53,South,Completed
+ORD00093,CUST0098,2025-03-30,Toys,Puzzle,2.0,84.48,East,completed
+ORD00253,CUST0098,2025-03-20,Beauty,Face Cream,1.0,8.74,West,Cancelled
+ORD00033,CUST0082,2025-08-21,apparel,Cap,2.0,,North,Completed
+ORD00136,CUST0059,2025-01-11,Beauty,Face Cream,2.0,130.37,West,Completed
+ORD00023,CUST0119,2025-08-03,electronics,Wireless Earbuds,3.0,149.9,North,Completed
+ORD00063,CUST0087,2025-08-26,Home & Kitchen,Air Fryer,1.0,90.17,East,completed
+ORD00449,CUST0073,2025-05-13,Electronics,Bluetooth Speaker,1.0,138.99,West,completed
+ORD00216,CUST0098,2025-05-01,Beauty,Perfume,3.0,85.99,north,Returned
+ORD00446,CUST0028,2025-05-12,Home & Kitchen,Coffee Maker,1.0,40.66,South ,Cancelled
+ORD00390,CUST0113,2025-04-23,Home & Kitchen,Cookware Set,1.0,58.77,north,Cancelled
+ORD00258,CUST0043,2025-04-08,Electronics,USB Cable,1.0,127.51,East,Completed
+ORD00053,CUST0035,2025-07-02,Toys,Puzzle,1.0,70.46,East,Returned
+ORD00395,CUST0085,2025-06-08,Beauty,Sunscreen,2.0,105.73,,
+ORD00174,CUST0068,2025-01-20,Toys,Action Figure,1.0,71.04,north,Returned
+ORD00036,CUST0100,2025-06-20,Electronics,Phone Charger,1.0,104.85,North,Cancelled
+ORD00179,CUST0051,2025-01-23,Toys,RC Car,1.0,94.9,North,Cancelled
+ORD00168,CUST0096,2025-04-05,Electronics,Phone Charger,1.0,25.68,West,Completed
+ORD00227,CUST0077,2025-05-28,apparel,Jeans,5.0,138.13,East,completed
+ORD00121,CUST0010,2025-05-06,Toys,Board Game,2.0,105.43,South ,Completed
+ORD00276,CUST0025,2025-01-03,Toys,RC Car,1.0,130.9,West,Returned
+ORD00045,CUST0037,2025-05-21,Home & Kitchen,Toaster,2.0,50.73,North,Cancelled
+ORD00301,CUST0079,2025-06-13,Sports,Water Bottle,3.0,65.12,north,completed
+ORD00325,CUST0064,2025-03-04,Home & Kitchen,Blender,2.0,95.92,South ,Cancelled
+ORD00077,CUST0077,2025-07-15,apparel,T-Shirt,1.0,24.82,West,completed
+ORD00209,CUST0002,2025-08-12,Sports,Water Bottle,1.0,141.0,East,Completed
+ORD00213,CUST0031,2025-01-02,Home & Kitchen,Coffee Maker,1.0,140.89,East,Completed
+ORD00268,CUST0041,2025-07-04,Toys,Action Figure,2.0,21.86,South ,Completed
+ORD00312,CUST0098,2025-07-18,Beauty,Sunscreen,2.0,149.69,South,completed
+ORD00217,CUST0015,2025-04-03,electronics,Power Bank,2.0,83.0,North,completed
+ORD00402,CUST0067,2025-07-24,Electronics,Phone Charger,1.0,125.84,East,completed
+ORD00010,CUST0034,2025-07-10,Toys,Puzzle,1.0,27.83,north,completed
+ORD00374,CUST0026,2025-01-14,electronics,USB Cable,2.0,50.37,South,Returned
+ORD00391,CUST0103,2025-03-11,electronics,USB Cable,2.0,144.65,West,Completed
+ORD00286,CUST0112,2025-03-25,apparel,Jacket,2.0,142.94,north,Completed
+ORD00296,CUST0032,2025-03-12,Sports,Running Shoes,5.0,27.86,South ,Completed
+ORD00105,CUST0080,2025-02-26,apparel,Jeans,2.0,121.87,South ,Returned
+ORD00313,CUST0043,03/08/2025,Electronics,Bluetooth Speaker,2.0,57.19,South ,Completed
+ORD00401,CUST0092,2025-05-02,Beauty,Sunscreen,5.0,96.01,South ,Cancelled
+ORD00386,CUST0064,2025-02-11,Apparel,Jacket,3.0,66.19,North,completed
+ORD00092,CUST0093,2025-07-30,Sports,Running Shoes,5.0,80.1,North,Cancelled
+ORD00183,CUST0075,2025-06-14,apparel,Cap,2.0,21.27,South,completed
+ORD00316,CUST0031,2025-04-22,Sports,Yoga Mat,2.0,88.63,South ,Returned
+ORD00422,CUST0093,2025-04-09,Beauty,Perfume,5.0,142.19,East,completed
+ORD00173,CUST0050,2025-06-15,Electronics,Bluetooth Speaker,1.0,41.51,East,Cancelled
+ORD00233,CUST0028,2025-07-05,electronics,Bluetooth Speaker,5.0,116.16,South ,completed
+ORD00437,CUST0014,2025-03-20,Toys,Board Game,2.0,58.94,West,completed
+ORD00037,CUST0004,2025-07-24,Home & Kitchen,Cookware Set,5.0,31.08,South,Completed
+ORD00157,CUST0120,26/02/2025,Home & Kitchen,Coffee Maker,1.0,142.39,West,Cancelled
+ORD00003,CUST0090,2025-08-11,Apparel,Sneakers,2.0,47.5,North,Returned
+ORD00243,CUST0025,2025-05-15,Sports,Dumbbells,1.0,138.36,South,Returned
+ORD00309,CUST0035,2025-08-23,Sports,Dumbbells,1.0,43.25,South ,Cancelled
+ORD00290,CUST0084,2025-08-13,Home & Kitchen,Air Fryer,1.0,132.17,East,Completed
+ORD00049,CUST0115,2025-06-17,Sports,Water Bottle,2.0,42.65,South ,Completed
+ORD00142,CUST0102,2025-04-24,Beauty,Shampoo,2.0,17.7,South ,Cancelled
+ORD00224,CUST0106,2025-04-19,apparel,Sneakers,3.0,110.11,north,Completed
+ORD00353,CUST0076,2025-01-04,apparel,Cap,2.0,138.24,South ,completed
+ORD00184,CUST0083,2025-01-08,Beauty,Sunscreen,1.0,125.18,North,Completed
+ORD00332,CUST0118,2025-05-03,Apparel,Cap,1.0,10.83,,
+ORD00409,CUST0118,2025-03-16,Apparel,Jeans,1.0,96.63,South ,Cancelled
+ORD00161,CUST0108,2025-04-28,Apparel,Sneakers,3.0,,North,Completed
+ORD00337,CUST0082,2025-07-27,Electronics,Bluetooth Speaker,2.0,53.19,north,Returned
+ORD00220,CUST0006,2025-02-25,Sports,Running Shoes,5.0,8.43,north,Completed
+ORD00100,CUST0023,2025-06-24,Home & Kitchen,Cookware Set,2.0,66.51,South,Returned
+ORD00381,CUST0076,2025-02-03,Sports,Yoga Mat,1.0,39.85,South,Completed
+ORD00236,CUST0118,2025-07-04,Toys,Board Game,1.0,122.0,West,Cancelled
+ORD00413,CUST0111,2025-06-07,Electronics,Phone Charger,5.0,72.27,South ,completed
+ORD00118,CUST0046,2025-01-07,apparel,Jeans,1.0,101.87,South,Completed
+ORD00342,CUST0077,2025-05-21,Home & Kitchen,Coffee Maker,1.0,111.94,North,Cancelled
+ORD00002,CUST0072,2025-05-10,Electronics,Wireless Earbuds,1.0,39.05,north,Completed
+ORD00114,CUST0088,2025-03-02,Electronics,Phone Charger,1.0,70.96,East,Completed
+ORD00425,CUST0083,2025-06-29,Sports,Yoga Mat,1.0,84.36,South ,Completed
+ORD00175,CUST0016,2025-05-13,electronics,Wireless Earbuds,3.0,34.42,West,completed
+ORD00254,CUST0046,2025-01-27,Toys,RC Car,2.0,80.77,North,Completed
+ORD00407,CUST0036,2025-06-05,Beauty,Sunscreen,2.0,67.45,South ,Returned
+ORD00185,CUST0038,2025-08-16,Sports,Resistance Bands,3.0,12.3,South ,completed
+ORD00166,CUST0026,28/04/2025,Home & Kitchen,Cookware Set,1.0,109.68,North,Cancelled
+ORD00373,CUST0075,2025-01-14,apparel,Sneakers,5.0,24.72,South ,completed
+ORD00275,CUST0072,2025-06-27,Sports,Dumbbells,2.0,98.24,South ,Returned
+ORD00193,CUST0048,2025-02-02,apparel,Cap,3.0,94.77,North,Completed
+ORD00001,CUST0087,2025-02-27,electronics,Wireless Earbuds,3.0,47.05,South,Completed
+ORD00055,CUST0110,2025-05-30,Apparel,Sneakers,2.0,136.49,South ,Completed
+ORD00376,CUST0098,2025-07-18,Electronics,USB Cable,1.0,37.73,South,completed
+ORD00029,CUST0059,2025-07-12,Home & Kitchen,Air Fryer,2.0,52.9,North,Completed
+ORD00207,CUST0083,2025-03-15,Toys,Board Game,3.0,36.32,East,Cancelled
+ORD00384,CUST0080,2025-06-19,Electronics,Phone Charger,2.0,101.96,north,Cancelled
+ORD00361,CUST0036,2025-04-03,Apparel,T-Shirt,2.0,15.18,South ,Returned
+ORD00050,CUST0007,2025-06-28,Sports,Dumbbells,1.0,122.18,north,Completed
+ORD00351,CUST0017,12/02/2025,Home & Kitchen,Blender,5.0,71.76,South,Returned
+ORD00021,CUST0008,2025-06-22,Sports,Water Bottle,5.0,111.53,South ,Completed
+ORD00294,CUST0057,2025-01-03,Home & Kitchen,Cookware Set,1.0,83.33,north,Returned
+ORD00177,CUST0109,2025-05-19,Beauty,Lipstick,3.0,17.22,East,Cancelled
+ORD00336,CUST0090,2025-02-02,Sports,Running Shoes,3.0,105.77,South,Completed
+ORD00380,CUST0097,2025-03-29,Beauty,Perfume,3.0,149.36,West,Cancelled
+ORD00034,CUST0072,22/05/2025,Home & Kitchen,Air Fryer,1.0,113.25,South ,Completed
+ORD00172,CUST0004,2025-07-11,electronics,USB Cable,1.0,80.86,South ,Returned
+ORD00008,CUST0108,2025-02-26,Sports,Running Shoes,3.0,105.72,South ,Cancelled
+ORD00319,CUST0006,2025-03-19,electronics,Wireless Earbuds,1.0,122.68,South ,completed
+ORD00066,CUST0056,2025-06-12,Toys,Building Blocks,2.0,144.43,West,Returned
+ORD00107,CUST0068,2025-07-21,Beauty,Perfume,1.0,36.51,north,Cancelled
+ORD00414,CUST0071,2025-07-21,apparel,T-Shirt,2.0,63.03,South ,Cancelled
+ORD00098,CUST0096,2025-06-25,Electronics,Power Bank,1.0,41.34,East,Returned
+ORD00111,CUST0084,2025-06-12,Beauty,Sunscreen,1.0,99.97,West,Cancelled
+ORD00361,CUST0036,2025-04-03,Apparel,T-Shirt,2.0,15.18,South ,Returned
+ORD00070,CUST0058,2025-06-26,Sports,Water Bottle,2.0,115.66,West,Completed
+ORD00347,CUST0006,2025-04-05,Sports,Dumbbells,1.0,133.74,South,Completed
+ORD00436,CUST0036,2025-07-02,Electronics,Phone Charger,1.0,119.56,South ,Completed
+ORD00130,CUST0019,2025-06-18,Electronics,Bluetooth Speaker,5.0,28.34,West,Completed
+ORD00317,CUST0018,2025-03-01,Sports,Running Shoes,1.0,72.29,North,Returned
+ORD00259,CUST0041,2025-06-27,Home & Kitchen,Air Fryer,1.0,93.66,South,Completed
+ORD00323,CUST0016,02/02/2025,electronics,Bluetooth Speaker,3.0,70.97,North,Cancelled
+ORD00151,CUST0099,2025-07-21,Home & Kitchen,Cookware Set,1.0,50.0,North,completed
+ORD00338,CUST0106,2025-02-12,electronics,Bluetooth Speaker,1.0,147.5,South ,Completed
+ORD00027,CUST0114,2025-03-02,electronics,Power Bank,1.0,103.88,West,Completed
+ORD00399,CUST0001,2025-01-10,Toys,Building Blocks,1.0,65.29,north,completed
+ORD00424,CUST0027,2025-01-02,electronics,Bluetooth Speaker,5.0,84.39,South ,Completed
+ORD00094,CUST0041,2025-08-08,Apparel,Jeans,2.0,62.38,West,Completed
+ORD00429,CUST0021,2025-06-19,apparel,Sneakers,2.0,64.11,North,Completed
+ORD00149,CUST0086,2025-07-22,electronics,Phone Charger,2.0,61.49,East,Returned
+ORD00423,CUST0115,2025-05-05,Beauty,Sunscreen,5.0,80.24,North,Cancelled
+ORD00120,CUST0039,2025-06-07,electronics,USB Cable,2.0,39.46,North,completed
+ORD00406,CUST0023,2025-02-15,Toys,RC Car,5.0,138.81,South ,completed
+ORD00139,CUST0068,2025-01-20,Beauty,Shampoo,1.0,118.63,north,Completed
+ORD00170,CUST0040,2025-01-21,Home & Kitchen,Toaster,1.0,53.61,East,Cancelled
+ORD00364,CUST0061,2025-01-06,Apparel,Jacket,3.0,66.15,South ,Completed
+ORD00203,CUST0105,2025-05-20,apparel,Jacket,1.0,89.43,West,Completed
+ORD00148,CUST0084,2025-02-06,Home & Kitchen,Air Fryer,1.0,90.75,East,Cancelled
+ORD00278,CUST0073,2025-03-15,apparel,T-Shirt,1.0,39.93,South,Completed
+ORD00257,CUST0077,2025-07-04,electronics,Phone Charger,1.0,142.08,South ,Completed
+ORD00068,CUST0044,06/06/2025,Toys,Puzzle,5.0,73.99,South ,Completed
+ORD00441,CUST0097,2025-06-07,Electronics,Bluetooth Speaker,5.0,144.89,South ,Returned
+ORD00132,CUST0035,2025-01-13,Electronics,Bluetooth Speaker,1.0,115.13,South ,Completed
+ORD00250,CUST0100,2025-06-07,Apparel,T-Shirt,1.0,93.93,north,Completed
+ORD00153,CUST0079,2025-07-04,Toys,Building Blocks,2.0,59.73,South,Completed
+ORD00363,CUST0100,2025-01-13,apparel,T-Shirt,1.0,11.9,South,completed
