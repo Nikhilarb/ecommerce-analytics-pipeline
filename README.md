@@ -37,3 +37,18 @@ and SQL (SQLite), analysing a messy e-commerce orders dataset.
 - Dataset: synthetic e-commerce orders (465 rows, 9 columns)
 
 ## Project structure
+
+## Sprint 2 — AWS Extension
+
+Rebuilt the Sprint 1 pipeline on AWS infrastructure: S3 → Athena → boto3 → Glue → Lambda → Amazon Quick (formerly QuickSight)
+
+**Notebook:** [Ecommerce_Analytics_Pipeline_Sprint2_AWS.ipynb](link)
+
+**What's new:**
+- Cloud storage (S3) replacing local CSV files
+- SQL queries directly on cloud files (Athena) — no database import step
+- Automated schema discovery (Glue Crawler)
+- Serverless, credential-free query execution (Lambda + IAM roles)
+- Interactive cloud dashboard (Amazon Quick)
+
+**Key skills demonstrated:** boto3, IAM security practices, async query handling, error-handling design, serverless architecture, cloud BI tools
