@@ -42,7 +42,7 @@ and SQL (SQLite), analysing a messy e-commerce orders dataset.
 
 Rebuilt the Sprint 1 pipeline on AWS infrastructure: S3 → Athena → boto3 → Glue → Lambda → Amazon Quick (formerly QuickSight)
 
-**Notebook:** [Ecommerce_Analytics_Pipeline_Sprint2_AWS.ipynb](link)
+**Notebook:** [Ecommerce_Analytics_Pipeline_Sprint2_AWS.ipynb] https://colab.research.google.com/drive/13hY_Rf65jh-15Ay_7nC0vEqu2sRlv6kl?usp=drive_link
 
 **What's new:**
 - Cloud storage (S3) replacing local CSV files
